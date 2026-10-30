@@ -102,7 +102,7 @@ When in `STRICT` mode, if an outdated client (older than `LATEST_CLIENT_VERSION`
 
 ## 📜 License
 
-This project is open-source. Feel free to fork, modify, and distribute.
+This project is licensed under the [GPL-3.0 license](LICENSE). Feel free to fork, modify, and distribute it, as long as derivative works are also released as open source under GPL-3.0.
 
 ## Disclaimer
 
