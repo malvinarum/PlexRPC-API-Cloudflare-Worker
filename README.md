@@ -5,6 +5,15 @@
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow)](https://www.buymeacoffee.com/malvinarum)
 [![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/malvinarum/PlexRPC-API-Cloudflare-Worker)
 
+> [!IMPORTANT]
+> **This backend is retired.** PlexRPC 2.6 and newer use the new API v2 backend:
+> **[malvinarum/PlexRPC-API](https://github.com/malvinarum/PlexRPC-API)**.
+>
+> This repository is archived and gets no more changes. The v1 API (`/api/*`) keeps running as it is for
+> PlexRPC 2.5 and older, but new features only come to 2.6+. To get them, update to the
+> [latest PlexRPC release](https://github.com/malvinarum/Plex-Rich-Presence/releases/latest).
+> If you self-host, deploy the new backend instead of this one.
+
 The official serverless backend service for **[PlexRPC](https://github.com/malvinarum/Plex-Rich-Presence)**.
 
 This Cloudflare Worker acts as a secure middleware between the PlexRPC Windows client and various third-party metadata APIs (Deezer, TMDB, Google Books). It secures API keys server-side, provides a unified endpoint for rich metadata, and enforces client versioning.
